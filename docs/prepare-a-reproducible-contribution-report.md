@@ -23,3 +23,9 @@ Add back the last required field and include that reduced example instead of pro
 Describe one action, then write what should happen and what actually happened.
 
 For example, after clearing a search, all three sample rows should return but only one appears.
+
+## Include a verification path
+
+Give the reviewer a command or sequence of visible actions to repeat after the fix.
+
+Include a neighboring case that already works so reviewers can check for regressions.

@@ -17,3 +17,9 @@ Distinguish a released build from a local branch so someone else can check the s
 Start with a small synthetic input. Remove unrelated fields until the behavior changes.
 
 Add back the last required field and include that reduced example instead of production data.
+
+## Separate expected and actual behavior
+
+Describe one action, then write what should happen and what actually happened.
+
+For example, after clearing a search, all three sample rows should return but only one appears.

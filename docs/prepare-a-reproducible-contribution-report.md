@@ -5,3 +5,9 @@
 Replace a title like Broken page with Search loses the selected filter after reload.
 
 A reviewer should be able to identify the control, action and symptom without opening the report.
+
+## Identify the tested revision
+
+Copy the short commit ID from `git rev-parse --short HEAD` and record the relevant tool version.
+
+Distinguish a released build from a local branch so someone else can check the same code.

@@ -11,3 +11,9 @@ A reviewer should be able to identify the control, action and symptom without op
 Copy the short commit ID from `git rev-parse --short HEAD` and record the relevant tool version.
 
 Distinguish a released build from a local branch so someone else can check the same code.
+
+## Isolate a minimal example
+
+Start with a small synthetic input. Remove unrelated fields until the behavior changes.
+
+Add back the last required field and include that reduced example instead of production data.

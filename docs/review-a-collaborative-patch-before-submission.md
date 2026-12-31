@@ -23,3 +23,9 @@ Check unexpected generated files and confirm the comparison uses the intended ba
 Record the exact test command, result and any skipped environment requirements in the pull request.
 
 A skipped integration suite should be visible separately from the passing unit checks.
+
+## Respond to review feedback
+
+For each requested change, link the relevant revision or explain the remaining disagreement with a reproducible example.
+
+Recheck the original symptom after revisions before asking the reviewer for another pass.
